@@ -1,0 +1,47 @@
+<DOCTYPE! html>
+    <html>
+        <title></title>
+        <body>
+            <table border="1">
+<tr>
+    <th>Time</th>
+    <th>No<br>Of<br>Minutes</th>
+    <th>Monday</th>
+    <th>Tuesday</th>
+    <th>Wednesday</th>
+    <th>Thursday</th>
+    <th></th>
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </table>
+            
+        </body>
+    </html>
